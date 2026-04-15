@@ -1,0 +1,9 @@
+cod_vendedor,nombre,regional,linea_asignada,activo
+V01,Alejandro Martínez,Caribe,OTC / Dermatología,1
+V02,Sandra Reyes,Caribe,Prescripción / Cardiología,1
+V03,Carlos Herrera,Andina,OTC / Dolor,1
+V04,Marcela Torres,Andina,OTC / Respiratorio,1
+V05,Jorge Palacios,Andina,Prescripción / Neurología,1
+V06,Patricia Gómez,Pacífica,OTC / General,1
+V07,Andrés López,Pacífica,OTC / Gastrointestinal,1
+V08,Natalia Serrano,Llanos,OTC / General,1

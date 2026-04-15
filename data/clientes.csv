@@ -1,0 +1,9 @@
+cod_cliente,razon_social,ciudad,departamento,canal,segmento
+C001,Droguería La Salud,Cartagena,Bolívar,Canal Independiente,Retail
+C002,Clínica Medicentro,Barranquilla,Atlántico,Institucional,Clínica
+C003,Farmacias Colsubsidio,Bogotá,Cundinamarca,Cadena Farmacéutica,Cadena
+C004,Hospital Universitario,Cali,Valle del Cauca,Institucional,Hospital
+C005,Droguerías Cruz Verde,Medellín,Antioquia,Cadena Farmacéutica,Cadena
+C006,Distribuidora MediFarma,Bucaramanga,Santander,Distribuidor,Distribuidor
+C007,Farmacia San Rafael,Villavicencio,Meta,Canal Independiente,Retail
+C008,Grupo Hospitalario del Norte,Montería,Córdoba,Institucional,Hospital
